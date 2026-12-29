@@ -1,0 +1,15 @@
+{
+  "client_id": "https://nexus69420.github.io/elio-connect/client.json",
+  "client_name": "Elio",
+  "client_uri": "https://nexus69420.github.io/elio-connect/",
+  "redirect_uris": [
+    "http://127.0.0.1:8000/oauth/elevenlabs/callback",
+    "http://127.0.0.1/oauth/elevenlabs/callback",
+    "http://localhost:8000/oauth/elevenlabs/callback",
+    "http://localhost/oauth/elevenlabs/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "application_type": "native",
+  "token_endpoint_auth_method": "none"
+}
